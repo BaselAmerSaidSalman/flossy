@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Flossy|فلوسي - Smart Salary Breakdown</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="icon" href="Images/NOBG.png" type="Image/png"/>
+</head>
+<body class="min-h-screen bg-green-100">
+  <!-- Header -->
+  <header class="bg-white/80 backdrop-blur-md border-b border-green-100 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center py-4">
+        <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 bg-green-800 rounded-xl flex items-center justify-center">
+            <!-- Calculator Icon -->
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6"/><path d="M9 11h6"/><path d="M9 15h.01"/><path d="M13 15h.01"/><path d="M17 15h.01"/></svg>
+          </div>
+          <span class="text-2xl font-bold bg-green-800 bg-clip-text text-transparent">
+            Flossy|فلوسي
+          </span>
+        </div>
+        <nav class="hidden md:flex items-center space-x-8">
+          <a href="#features" class="text-gray-600 hover:text-green-600 transition-colors">Features</a>
+          <a href="#how-it-works" class="text-gray-600 hover:text-green-600 transition-colors">How it Works</a>
+          <a href="#testimonials" class="text-gray-600 hover:text-green-600 transition-colors">Reviews</a>
+          <a href="login.html" class="bg-green-800 text-white px-6 py-2 rounded-lg hover:bg-green-900 transition-all duration-200 transform hover:scale-105">Get Started</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="py-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <div class="inline-flex items-center space-x-2 bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-medium mb-6">
+          <!-- Star Icon -->
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <span>Trusted by 50,000+ professionals</span>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
+          Flossy|فلوسي
+          <span class="bg-green-800 bg-clip-text text-transparent block">
+            Salary Breakdown
+          </span>
+        </h1>
+        <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto leading-relaxed">
+          Take control of your finances with our intelligent salary calculator. 
+          Get personalized budget breakdowns, financial insights, and actionable recommendations 
+          to optimize your financial future.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="login.html" class="bg-green-800 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-green-900 transition-all duration-200 transform hover:scale-105 flex items-center justify-center space-x-2">
+            <span>Start Free Analysis</span>
+            <!-- ArrowRight Icon -->
+            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </a>
+          <!-- <button class="border-2 border-green-300 text-gray-700 px-8 py-4 rounded-xl text-lg font-semibold hover:border-green-400 hover:text-green-600 transition-all duration-200">
+            Watch Demo
+          </button> -->
+        </div>
+        <div class="flex items-center justify-center space-x-8 mt-12 text-sm text-gray-500">
+          <div class="flex items-center space-x-2">
+            <!-- CheckCircle Icon -->
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>100% Free</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>No Sign-up Required</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>Privacy First</span>
+          </div>
+        </div>
+      </div>
+      <!-- Feature Grid -->
+      <div class="grid md:grid-cols-3 gap-8 mt-20">
+        <div class="bg-white/60 backdrop-blur-sm p-8 rounded-2xl border border-green-100 hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 bg-green-800 rounded-xl flex items-center justify-center mb-4">
+            <!-- PieChart Icon -->
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12A9 9 0 1 1 12 3v9z"/><path d="M22 12A10 10 0 1 0 12 22"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Smart Budgeting</h3>
+          <p class="text-gray-600">Automatically categorize your expenses and get personalized budget recommendations based on your income and goals.</p>
+        </div>
+        <div class="bg-white/60 backdrop-blur-sm p-8 rounded-2xl border border-green-100 hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 bg-green-800 rounded-xl flex items-center justify-center mb-4">
+            <!-- TrendingUp Icon -->
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="17 18 11 12 7 16 2 11"/><polyline points="22 6 12 17 7 12"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Financial Insights</h3>
+          <p class="text-gray-600">Get actionable insights about your spending patterns, savings potential, and investment opportunities.</p>
+        </div>
+        <div class="bg-white/60 backdrop-blur-sm p-8 rounded-2xl border border-green-100 hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 bg-green-800 rounded-xl flex items-center justify-center mb-4">
+            <!-- Shield Icon -->
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Secure & Private</h3>
+          <p class="text-gray-600">Your financial data stays on your device. We use industry-standard security to protect your privacy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-gray-900 mb-4">Powerful Features</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">Everything you need to take control of your finances and plan for the future.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="p-6 rounded-xl border border-green-200 hover:shadow-lg transition-all duration-300">
+          <!-- Calculator Icon -->
+          <svg class="w-8 h-8 text-green-600 mb-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6"/><path d="M9 11h6"/><path d="M9 15h.01"/><path d="M13 15h.01"/><path d="M17 15h.01"/></svg>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Smart Calculator</h3>
+          <p class="text-gray-600">Advanced salary calculations with tax optimization and deduction planning.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-green-200 hover:shadow-lg transition-all duration-300">
+          <!-- BarChart3 Icon -->
+          <svg class="w-8 h-8 text-green-600 mb-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="12" width="4" height="8"/><rect x="9" y="8" width="4" height="12"/><rect x="15" y="4" width="4" height="16"/></svg>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Visual Breakdowns</h3>
+          <p class="text-gray-600">Beautiful charts and graphs to visualize your income distribution.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-green-200 hover:shadow-lg transition-all duration-300">
+          <!-- Target Icon -->
+          <svg class="w-8 h-8 text-green-600 mb-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Goal Setting</h3>
+          <p class="text-gray-600">Set and track financial goals with personalized recommendations.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-green-200 hover:shadow-lg transition-all duration-300">
+          <!-- DollarSign Icon -->
+          <svg class="w-8 h-8 text-green-600 mb-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Investment Planning</h3>
+          <p class="text-gray-600">Get insights on optimal savings and investment allocation.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-green-200 hover:shadow-lg transition-all duration-300">
+          <!-- Users Icon -->
+          <svg class="w-8 h-8 text-green-600 mb-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Comparison Tools</h3>
+          <p class="text-gray-600">Compare your financial health with industry benchmarks.</p>
+        </div>
+        <div class="p-6 rounded-xl border border-green-200 hover:shadow-lg transition-all duration-300">
+          <!-- Award Icon -->
+          <svg class="w-8 h-8 text-green-600 mb-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Expert Insights</h3>
+          <p class="text-gray-600">Receive professional financial advice tailored to your situation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="py-20 bg-gradient-to-br from-green-50 to-emerald-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-gray-900 mb-4">How It Works</h2>
+        <p class="text-xl text-gray-600">Get started in just 3 simple steps</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-800 rounded-full flex items-center justify-center text-white font-bold text-xl mx-auto mb-6">01</div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Enter Your Salary</h3>
+          <p class="text-gray-600">Input your monthly or annual salary along with your tax information.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-800 rounded-full flex items-center justify-center text-white font-bold text-xl mx-auto mb-6">02</div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Set Your Goals</h3>
+          <p class="text-gray-600">Define your savings goals, housing budget, and financial priorities.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-green-800 rounded-full flex items-center justify-center text-white font-bold text-xl mx-auto mb-6">03</div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Get Insights</h3>
+          <p class="text-gray-600">Receive personalized breakdown, insights, and actionable recommendations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-gray-900 mb-4">What Our Users Say</h2>
+        <p class="text-xl text-gray-600">Join thousands of satisfied users</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-green-50 p-6 rounded-xl">
+          <div class="flex items-center mb-4">
+            <!-- 5 Star Icons -->
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <p class="text-gray-700 mb-4">"Flossy|فلوسي helped me optimize my budget and increase my savings by 40%. The insights are incredibly valuable!"</p>
+          <div>
+            <div class="font-semibold text-gray-900">Sarah Johnson</div>
+            <div class="text-sm text-gray-600">Software Engineer</div>
+          </div>
+        </div>
+        <div class="bg-green-50 p-6 rounded-xl">
+          <div class="flex items-center mb-4">
+            <!-- 5 Star Icons -->
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <p class="text-gray-700 mb-4">"Finally, a financial tool that actually makes sense. The visualizations help me understand where my money goes."</p>
+          <div>
+            <div class="font-semibold text-gray-900">Michael Chen</div>
+            <div class="text-sm text-gray-600">Marketing Manager</div>
+          </div>
+        </div>
+        <div class="bg-green-50 p-6 rounded-xl">
+          <div class="flex items-center mb-4">
+            <!-- 5 Star Icons -->
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400 fill-current" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <p class="text-gray-700 mb-4">"The goal-setting feature is amazing. I've been able to plan for my house down payment effectively."</p>
+          <div>
+            <div class="font-semibold text-gray-900">Emily Davis</div>
+            <div class="text-sm text-gray-600">Product Designer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 bg-green-800">
+    <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+      <h2 class="text-4xl font-bold text-white mb-6">Ready to Take Control of Your Finances?</h2>
+      <p class="text-xl text-green-100 mb-8">Join thousands of professionals who are already optimizing their financial future with Flossy|فلوسي.</p>
+      <a href="login.html" class="bg-white text-green-600 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-gray-50 transition-all duration-200 transform hover:scale-105">Start Your Free Analysis</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="flex items-center space-x-3 mb-4 md:mb-0">
+          <div class="w-8 h-8 bg-green-800 rounded-lg flex items-center justify-center">
+            <!-- Calculator Icon -->
+            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6"/><path d="M9 11h6"/><path d="M9 15h.01"/><path d="M13 15h.01"/><path d="M17 15h.01"/></svg>
+          </div>
+          <span class="text-xl font-bold">Flossy|فلوسي</span>
+        </div>
+        <div class="flex space-x-6 text-sm text-green-100">
+          <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+          <a href="#" class="hover:text-white transition-colors">Contact</a>
+        </div>
+      </div>
+      <div class="border-t border-green-800 mt-8 pt-8 text-center text-green-100">
+        <p>&copy; 2025 Flossy|فلوسي. Built with care for your financial planning.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
